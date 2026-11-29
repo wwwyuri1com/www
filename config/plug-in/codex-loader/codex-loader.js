@@ -1771,7 +1771,7 @@ Y1Data.ready.then(() => {
 
         if (depth > 0) {
             post.style.marginLeft =
-                `${depth}em`;
+                "-1em";
         }
 
 
